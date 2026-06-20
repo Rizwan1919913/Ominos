@@ -1,0 +1,18 @@
+[
+  {
+    "cancellation_reason_id": 1,
+    "cancellation_reason": "Kitchen backlogged/Delayed"
+  },
+  {
+    "cancellation_reason_id": 2,
+    "cancellation_reason": "Customer request changed"
+  },
+  {
+    "cancellation_reason_id": 3,
+    "cancellation_reason": "Out of stock items"
+  },
+  {
+    "cancellation_reason_id": 4,
+    "cancellation_reason": "No cancellation (Success)"
+  }
+]

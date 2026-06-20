@@ -1,0 +1,42 @@
+[
+  {
+    "order_status_id": 1,
+    "order_status": "Placed",
+    "is_active": true
+  },
+  {
+    "order_status_id": 2,
+    "order_status": "Baking",
+    "is_active": true
+  },
+  {
+    "order_status_id": 3,
+    "order_status": "Out for Delivery",
+    "is_active": true
+  },
+  {
+    "order_status_id": 4,
+    "order_status": "Delivered",
+    "is_active": false
+  },
+  {
+    "order_status_id": 5,
+    "order_status": "Cancelled",
+    "is_active": false
+  },
+  {
+    "order_status_id": 6,
+    "order_status": "Preparing",
+    "is_active": true
+  },
+  {
+    "order_status_id": 7,
+    "order_status": "Ready for Pickup",
+    "is_active": true
+  },
+  {
+    "order_status_id": 8,
+    "order_status": "Refunded",
+    "is_active": false
+  }
+]

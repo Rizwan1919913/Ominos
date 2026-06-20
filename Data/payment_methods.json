@@ -1,0 +1,44 @@
+[
+  {
+    "payment_method_id": 1,
+    "payment_method": "Credit Card",
+    "is_card": true,
+    "requires_auth_gateway": true
+  },
+  {
+    "payment_method_id": 2,
+    "payment_method": "Debit Card",
+    "is_card": true,
+    "requires_auth_gateway": true
+  },
+  {
+    "payment_method_id": 3,
+    "payment_method": "Digital Wallet (Apple/Google Pay)",
+    "is_card": false,
+    "requires_auth_gateway": false
+  },
+  {
+    "payment_method_id": 4,
+    "payment_method": "Cash on Delivery",
+    "is_card": false,
+    "requires_auth_gateway": false
+  },
+  {
+    "payment_method_id": 5,
+    "payment_method": "Bank Transfer",
+    "is_card": false,
+    "requires_auth_gateway": true
+  },
+  {
+    "payment_method_id": 6,
+    "payment_method": "PayPal",
+    "is_card": false,
+    "requires_auth_gateway": true
+  },
+  {
+    "payment_method_id": 7,
+    "payment_method": "Gift Card",
+    "is_card": false,
+    "requires_auth_gateway": false
+  }
+]
